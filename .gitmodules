@@ -1,0 +1,7 @@
+[submodule "experiments/Qwen3-TTS"]
+    path = experiments/Qwen3-TTS
+    url = git@github.com:dark-Brat-boy/Qwen3-TTS.git
+
+[submodule "experiments/qwen_megakernel"]
+    path = experiments/qwen_megakernel
+    url = git@github.com:dark-Brat-boy/qwen_megakernel.git
