@@ -5,6 +5,3 @@ __pycache__/
 .DS_Store
 .cursor/
 .env
-
-experiments/Qwen3-TTS/
-experiments/qwen_megakernel/
