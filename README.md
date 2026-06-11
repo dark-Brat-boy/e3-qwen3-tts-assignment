@@ -4,6 +4,26 @@ Integration of [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) with a pluggable
 
 ---
 
+## Repository Structure
+
+Main submission repository:
+
+- https://github.com/dark-Brat-boy/e3-qwen3-tts-assignment
+
+Modified Qwen3-TTS fork:
+
+- https://github.com/dark-Brat-boy/Qwen3-TTS
+
+Modified qwen_megakernel fork:
+
+- https://github.com/dark-Brat-boy/qwen_megakernel
+
+Notes:
+
+- The main repository contains design documentation, integration notes, and project structure.
+- The Qwen3-TTS fork contains the streaming TTS, Pipecat integration, and decoder backend abstraction work.
+- The qwen_megakernel fork contains the megakernel integration and talker decoder backend implementation.
+
 ## 1. Project Overview
 
 This project implements the e3/Contrario take-home assignment: replace the Qwen3-TTS Talker decoder inference hot path with a CUDA megakernel backend, add streaming TTS, and wire the result into a local Pipecat voice assistant.
